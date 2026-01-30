@@ -1,11 +1,11 @@
 package main;
 
-public class Ciklusok {
+public class CiklusokMetodussal {
     /* psvm tab */
     public static void main(String[] args) {
         int dbsor=3;
-        int dboszlop=5;
-        int betudb= 10;
+        int dboszlop=10;
+        int betudb= 7;
         char betu='a';
         String szoveg=""+betu;
         int i;
@@ -18,14 +18,17 @@ public class Ciklusok {
             betudb=dboszlop;
             dboszlop=nagyobb;
         
+            
+            
         i=0;
         while(i<betudb-1){
         szoveg+=betu;}
         i++;
+        
             while(i<dbsor){
                 String form="%"+dboszlop+"s\n";
                 System.out.printf(form, szoveg);
-                i++;}}
+                i++;}
         
         
         
